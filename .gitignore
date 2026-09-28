@@ -1,12 +1,20 @@
 # Python
+__pycache__/
+.venv/
+build/
+dist/
+wheels/
 .coverage
-.venv
-dist
+*.py[oc]
+*.egg-info
 
 # IDE
-.idea
-.vscode
+.idea/
+.vscode/
 
 # OS
-.DS_Store
-Thumbs.db
+*.DS_Store
+*Thumbs.db
+
+# Project
+.env
