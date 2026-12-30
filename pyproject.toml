@@ -8,7 +8,7 @@ authors = [
 dependencies = [
     "numpy==2.3.4",
     "pandas==2.2.3",
-    "pyarrow==21.0.0",
+    "pyarrow==26.0.1",
     "pyspark==4.2.0",
 ]
 readme = "README.md"
